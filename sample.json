@@ -1,0 +1,42 @@
+{
+  "cwd": "/home/user/projects/example",
+  "session_id": "00000000-0000-0000-0000-000000000000",
+  "session_name": null,
+  "transcript_path": "/home/user/.copilot/session-state/00000000-0000-0000-0000-000000000000",
+  "model": {
+    "id": "claude-sonnet-5.5",
+    "display_name": "claude-sonnet-5.5 · medium",
+    "auto_tier": null,
+    "pending_auto_tier": null
+  },
+  "workspace": { "current_dir": "/home/user/projects/example" },
+  "username": null,
+  "remote": { "connected": false },
+  "version": "1.0.119",
+  "cost": {
+    "total_api_duration_ms": 84000,
+    "total_lines_added": 42,
+    "total_lines_removed": 7,
+    "total_duration_ms": 360000,
+    "total_premium_requests": 3
+  },
+  "context_window": {
+    "total_input_tokens": 120000,
+    "total_output_tokens": 12000,
+    "total_cache_read_tokens": 90000,
+    "total_cache_write_tokens": 5000,
+    "total_tokens": 132000,
+    "context_window_size": 200000,
+    "used_percentage": 0,
+    "remaining_percentage": 100,
+    "remaining_tokens": 200000,
+    "last_call_input_tokens": 52000,
+    "last_call_output_tokens": 900,
+    "total_reasoning_tokens": 3000,
+    "current_context_tokens": 52000,
+    "displayed_context_limit": 200000,
+    "current_context_used_percentage": 26
+  },
+  "ai_used": { "total_nano_aiu": 0, "formatted": "0" },
+  "allow_all_enabled": false
+}
